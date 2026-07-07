@@ -1,7 +1,7 @@
 ## Interface: 20504
 ## Title: SmuCharPanel – Enchants & Gems
 ## Notes: Shows enchant and gem status for all equipped items, to the right of the Character Frame.
-## Author: SmuCharPanel
+## Author: Smuve
 ## Version: 1.0.0
 
 SmuCharPanel.lua
